@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Defect inspection</title>
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#2F7A80">
+<meta name="theme-color" content="#FFFFFF">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="icon" href="icon-192.png">
@@ -13,27 +13,14 @@
 <style>
 :root{
   color-scheme: light;
-  --bg:#E4EAEC; --surface:#F8FAFA; --raised:#FFFFFF; --ink:#1B2A34; --muted:#52636D; --line:#C6D0D5;
-  --primary:#1F5FA6; --primary-ink:#FFFFFF; --hazard:#B3212F;
-  --teal:#2F7A80; --teal-ink:#FFFFFF; --teal-bg:#DCEEEF;
-  --amber:#E9A93B; --amber-ink:#1B2A34; --amber-bg:#FBEBCB;
-  --red:#C93A33; --red-ink:#FFFFFF; --red-bg:#F8DAD7;
+  --bg:#FFFFFF; --surface:#FFFFFF; --raised:#FFFFFF; --ink:#1B2A34; --muted:#5B6870; --line:#E1E6E9;
+  --primary:#4C8E26; --primary-ink:#FFFFFF; --hazard:#B3212F;
+  --teal:#3E8E96; --teal-ink:#FFFFFF; --teal-bg:#E1F0F1;
+  --amber:#D9A02B; --amber-ink:#1B2A34; --amber-bg:#FBF0D5;
+  --red:#D5412F; --red-ink:#FFFFFF; --red-bg:#FBE0DB;
   --cam:#2A2326;
   --rt-red:#C93A33; --rt-red-ink:#FFFFFF; --rt-yel:#F2C230; --rt-yel-ink:#1B2A34; --rt-grn:#2E9E5B; --rt-grn-ink:#FFFFFF;
-  --ok:#277A4B; --ok-ink:#FFFFFF; --ok-bg:#DDEFE5; --off:#66747C;
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    color-scheme: dark;
-    --bg:#0F161A; --surface:#182229; --raised:#1F2B33; --ink:#E7EDF0; --muted:#9DACB5; --line:#33444E;
-    --primary:#6FAEEA; --primary-ink:#0D1A26; --hazard:#FF8C97;
-    --teal:#4FA6AD; --teal-ink:#08181A; --teal-bg:#173A3D;
-    --amber:#E9A93B; --amber-ink:#1B2A34; --amber-bg:#443211;
-    --red:#E5645D; --red-ink:#230806; --red-bg:#4A1D1A;
-    --cam:#3A3236;
-    --rt-red:#E5645D; --rt-red-ink:#230806; --rt-yel:#F2C94C; --rt-yel-ink:#1B2A34; --rt-grn:#5CC98B; --rt-grn-ink:#0C2417;
-    --ok:#6CCB9B; --ok-ink:#0C2417; --ok-bg:#173A2B; --off:#4A5A64;
-  }
+  --ok:#4C8E26; --ok-ink:#FFFFFF; --ok-bg:#E4F1DA; --off:#66747C;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;--fs:.9}
@@ -70,7 +57,6 @@ textarea{resize:vertical;line-height:1.4}
 .card.b .tile{background:var(--teal-bg);color:var(--teal)}
 .card.u .tile{background:var(--amber-bg);color:#8A5A00}
 .card.i .tile{background:var(--red-bg);color:var(--red)}
-@media (prefers-color-scheme: dark){ .card.u .tile{color:var(--amber)} }
 .addbtn{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 12px;border-radius:999px;border:0;font-weight:650;font-size:calc(13.5px*var(--fs,1))}
 .card.b .addbtn{background:var(--teal);color:var(--teal-ink)}
 .card.u .addbtn{background:var(--amber);color:var(--amber-ink)}
@@ -186,6 +172,16 @@ a.btn{text-decoration:none}
 .linkbtn{background:none;border:0;color:var(--primary);font-weight:650;padding:10px 4px;min-height:44px;text-decoration:underline}
 .sheet h3{font-size:calc(16px*var(--fs,1));margin:20px 0 6px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* look and feel: green, teal, amber and red on white */
+.card{border:0;border-radius:18px;box-shadow:0 2px 12px rgba(31,45,58,.10)}
+.chead h2{text-transform:uppercase;letter-spacing:.06em;font-size:calc(13px*var(--fs,1));font-weight:800}
+.thead,.phead{text-transform:uppercase;letter-spacing:.05em;font-weight:700}
+.btn{border-radius:14px}
+.addbtn{box-shadow:0 2px 6px rgba(31,45,58,.18)}
+.topbar{box-shadow:0 1px 0 var(--line)}
+.pseg{background:#EDF0F2}
+input[type=text],input[type=date],input[type=search],select,textarea{border-radius:10px}
 </style>
 </head>
 <body>
